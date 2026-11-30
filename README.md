@@ -1,4 +1,4 @@
-# Hi there, I'm Lucas Saiani 👋
+# Hi there, I'm Lucas 👋
 
 Full Stack Software Developer based in **Sydney, Australia**, with 5+ years of experience building scalable web applications, desktop systems, and RESTful APIs.
 

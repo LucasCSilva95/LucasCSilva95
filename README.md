@@ -4,7 +4,7 @@
 [![](https://img.shields.io/badge/-@lucascsilva95-D14836?style=flat-square&logo=gmail&logoColor=ffffff)](mailto:lucascsilva95@gmail.com)
 [![](https://img.shields.io/badge/-@lucascsilva95-%23E4405F?style=flat-square&logo=instagram&logoColor=ffffff)](https://instagram.com/lucascsilva95)
 
-## 𝗠𝘆 𝗧𝗲𝗰𝗸 𝗦𝘁𝗮𝗰𝗸
+## 𝗠𝘆 𝗧𝗲𝗰h 𝗦𝘁𝗮𝗰𝗸
 - Working with:
     <p align="left">
         <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
@@ -76,12 +76,3 @@
             <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
         </a> 
     </p>
-
-
-## 𝗦𝘁𝗮𝘁𝘀
-<p align="center">
-    <a href="https://github.com/LucasCSilva95">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucascsilva95&theme=react&show_icons=true"/>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucascsilva95&langs_count=7&theme=react"/>
-    </a>
-</p>
